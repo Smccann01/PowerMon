@@ -1,0 +1,8 @@
+system:
+  name: PowerMon
+  timezone: America/Chicago
+  listen: 127.0.0.1:8090
+gateways: []
+devices: []
+profiles: []
+alarms: []
